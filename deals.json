@@ -64,6 +64,15 @@
    "cur": "INR"
   },
   {
+   "t": "Ghost of Tsushima DIRECTOR'S CUT",
+   "u": "https://store.steampowered.com/app/2215430",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "orig": 399900,
+   "price": 199900,
+   "off": 50,
+   "cur": "INR"
+  },
+  {
    "t": "Cyberpunk 2077: Phantom Liberty",
    "u": "https://store.steampowered.com/app/2138330",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
@@ -79,15 +88,6 @@
    "orig": 299900,
    "price": 209900,
    "off": 30,
-   "cur": "INR"
-  },
-  {
-   "t": "Crimson Desert Enhanced",
-   "u": "https://store.steampowered.com/app/3321460",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
-   "orig": 449900,
-   "price": 359900,
-   "off": 20,
    "cur": "INR"
   }
  ],
@@ -129,12 +129,12 @@
    "cur": "INR"
   },
   {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 374900,
-   "price": 164900,
-   "off": 56,
+   "t": "Baldur's Gate 3",
+   "u": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+   "orig": 299900,
+   "price": 209900,
+   "off": 30,
    "cur": "INR"
   },
   {
@@ -144,15 +144,6 @@
    "orig": 374900,
    "price": 164900,
    "off": 56,
-   "cur": "INR"
-  },
-  {
-   "t": "Call of Duty®: Modern Warfare® 4",
-   "u": "https://store.steampowered.com/app/4435490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-   "orig": 499900,
-   "price": 424900,
-   "off": 15,
    "cur": "INR"
   }
  ],
@@ -172,23 +163,23 @@
    "cur": "INR"
   }
  ],
- "updated": "Nov 29, 2026 12:54 AM IST",
+ "updated": "Nov 30, 2026 12:55 AM IST",
  "indies": [
-  {
-   "t": "RimWorld",
-   "u": "https://store.steampowered.com/app/294100",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
-   "orig": 150000,
-   "price": 120000,
-   "off": 20,
-   "cur": "INR"
-  },
   {
    "t": "Dressmaker",
    "u": "https://store.steampowered.com/app/4019220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1794041965",
    "orig": 71900,
    "price": 57500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "RimWorld",
+   "u": "https://store.steampowered.com/app/294100",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+   "orig": 150000,
+   "price": 120000,
    "off": 20,
    "cur": "INR"
   },
@@ -202,6 +193,15 @@
    "cur": "INR"
   },
   {
+   "t": "SHRED A BILLION",
+   "u": "https://store.steampowered.com/app/5472080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795766675",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Risk of Rain 2",
    "u": "https://store.steampowered.com/app/632360",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
@@ -211,11 +211,11 @@
    "cur": "INR"
   },
   {
-   "t": "SHRED A BILLION",
-   "u": "https://store.steampowered.com/app/5472080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795766675",
-   "orig": 36900,
-   "price": 29500,
+   "t": "Reshine",
+   "u": "https://store.steampowered.com/app/4253570",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
+   "orig": 44900,
+   "price": 35900,
    "off": 20,
    "cur": "INR"
   },
@@ -229,21 +229,12 @@
    "cur": "INR"
   },
   {
-   "t": "Cuphead",
-   "u": "https://store.steampowered.com/app/268910",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
-   "orig": 56500,
-   "price": 39500,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
-   "t": "Reshine",
-   "u": "https://store.steampowered.com/app/4253570",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
-   "orig": 44900,
-   "price": 35900,
-   "off": 20,
+   "t": "BOMBANANA!",
+   "u": "https://store.steampowered.com/app/4656000",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1795779405",
+   "orig": 41500,
+   "price": 24900,
+   "off": 40,
    "cur": "INR"
   }
  ]
