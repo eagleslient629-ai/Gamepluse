@@ -1,12 +1,12 @@
 {
  "steam": [
   {
-   "t": "Detroit: Become Human",
-   "u": "https://store.steampowered.com/app/1222140",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
-   "orig": 199900,
-   "price": 19900,
-   "off": 90,
+   "t": "FINAL FANTASY VII REBIRTH",
+   "u": "https://store.steampowered.com/app/2909400",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+   "orig": 349900,
+   "price": 52400,
+   "off": 85,
    "cur": "INR"
   },
   {
@@ -25,15 +25,6 @@
    "orig": 499900,
    "price": 124900,
    "off": 75,
-   "cur": "INR"
-  },
-  {
-   "t": "SILENT HILL f",
-   "u": "https://store.steampowered.com/app/2947440",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-   "orig": 320000,
-   "price": 89600,
-   "off": 72,
    "cur": "INR"
   },
   {
@@ -82,12 +73,21 @@
    "cur": "INR"
   },
   {
-   "t": "Baldur's Gate 3",
-   "u": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-   "orig": 299900,
-   "price": 209900,
-   "off": 30,
+   "t": "Warhammer 40,000: Dawn of War IV Commander Edition",
+   "u": "https://store.steampowered.com/app/1624417",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
+   "orig": 629900,
+   "price": 566900,
+   "off": 10,
+   "cur": "INR"
+  },
+  {
+   "t": "Warhammer 40,000: Dawn of War IV",
+   "u": "https://store.steampowered.com/app/2272360",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
+   "orig": 419900,
+   "price": 377900,
+   "off": 10,
    "cur": "INR"
   }
  ],
@@ -95,19 +95,19 @@
   {
    "t": "Warhammer 40,000: Dawn of War IV Commander Edition",
    "u": "https://store.steampowered.com/app/1624417",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1786550481",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
    "orig": 629900,
    "price": 566900,
    "off": 10,
    "cur": "INR"
   },
   {
-   "t": "Cyberpunk 2077: Ultimate Edition",
-   "u": "https://store.steampowered.com/app/32470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
-   "orig": 449800,
-   "price": 165400,
-   "off": 60,
+   "t": "Warhammer 40,000: Dawn of War IV",
+   "u": "https://store.steampowered.com/app/2272360",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
+   "orig": 419900,
+   "price": 377900,
+   "off": 10,
    "cur": "INR"
   },
   {
@@ -120,12 +120,12 @@
    "cur": "INR"
   },
   {
-   "t": "Cyberpunk 2077",
-   "u": "https://store.steampowered.com/app/1091500",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
-   "orig": 299900,
-   "price": 89900,
-   "off": 70,
+   "t": "Cyberpunk 2077: Ultimate Edition",
+   "u": "https://store.steampowered.com/app/32470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
+   "orig": 449800,
+   "price": 165400,
+   "off": 60,
    "cur": "INR"
   },
   {
@@ -133,17 +133,17 @@
    "u": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
    "orig": 299900,
-   "price": 209900,
-   "off": 30,
+   "price": 299900,
+   "off": 0,
    "cur": "INR"
   },
   {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 374900,
-   "price": 164900,
-   "off": 56,
+   "t": "EA SPORTS FC™ 27",
+   "u": "https://store.steampowered.com/app/4080220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1793610006",
+   "orig": 399900,
+   "price": 199900,
+   "off": 50,
    "cur": "INR"
   }
  ],
@@ -163,7 +163,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Nov 30, 2026 12:55 AM IST",
+ "updated": "Dec 01, 2026 01:03 AM IST",
  "indies": [
   {
    "t": "Dressmaker",
@@ -193,15 +193,6 @@
    "cur": "INR"
   },
   {
-   "t": "SHRED A BILLION",
-   "u": "https://store.steampowered.com/app/5472080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795766675",
-   "orig": 36900,
-   "price": 29500,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
    "t": "Risk of Rain 2",
    "u": "https://store.steampowered.com/app/632360",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
@@ -211,11 +202,20 @@
    "cur": "INR"
   },
   {
-   "t": "Reshine",
-   "u": "https://store.steampowered.com/app/4253570",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
-   "orig": 44900,
-   "price": 35900,
+   "t": "SHRED A BILLION",
+   "u": "https://store.steampowered.com/app/5472080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1795992769",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Dispatch",
+   "u": "https://store.steampowered.com/app/2592160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1792683942",
+   "orig": 130000,
+   "price": 104000,
    "off": 20,
    "cur": "INR"
   },
@@ -229,12 +229,12 @@
    "cur": "INR"
   },
   {
-   "t": "BOMBANANA!",
-   "u": "https://store.steampowered.com/app/4656000",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1795779405",
-   "orig": 41500,
-   "price": 24900,
-   "off": 40,
+   "t": "Cuphead",
+   "u": "https://store.steampowered.com/app/268910",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
+   "orig": 56500,
+   "price": 39500,
+   "off": 30,
    "cur": "INR"
   }
  ]
