@@ -48,18 +48,9 @@
   {
    "t": "007 First Light",
    "u": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
    "orig": 349900,
    "price": 174900,
-   "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Ghost of Tsushima DIRECTOR'S CUT",
-   "u": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "orig": 399900,
-   "price": 199900,
    "off": 50,
    "cur": "INR"
   },
@@ -70,6 +61,15 @@
    "orig": 149900,
    "price": 89900,
    "off": 40,
+   "cur": "INR"
+  },
+  {
+   "t": "Hela: of Mice & Magic",
+   "u": "https://store.steampowered.com/app/3161310",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796126887",
+   "orig": 169900,
+   "price": 144400,
+   "off": 15,
    "cur": "INR"
   },
   {
@@ -84,7 +84,7 @@
   {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
    "orig": 419900,
    "price": 377900,
    "off": 10,
@@ -104,37 +104,10 @@
   {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796054416",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
    "orig": 419900,
    "price": 377900,
    "off": 10,
-   "cur": "INR"
-  },
-  {
-   "t": "Red Dead Redemption 2",
-   "u": "https://store.steampowered.com/app/1174180",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "orig": 499900,
-   "price": 124900,
-   "off": 75,
-   "cur": "INR"
-  },
-  {
-   "t": "Cyberpunk 2077: Ultimate Edition",
-   "u": "https://store.steampowered.com/app/32470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
-   "orig": 449800,
-   "price": 165400,
-   "off": 60,
-   "cur": "INR"
-  },
-  {
-   "t": "Baldur's Gate 3",
-   "u": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-   "orig": 299900,
-   "price": 299900,
-   "off": 0,
    "cur": "INR"
   },
   {
@@ -144,6 +117,15 @@
    "orig": 399900,
    "price": 199900,
    "off": 50,
+   "cur": "INR"
+  },
+  {
+   "t": "Red Dead Redemption 2",
+   "u": "https://store.steampowered.com/app/1174180",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "orig": 499900,
+   "price": 124900,
+   "off": 75,
    "cur": "INR"
   }
  ],
@@ -163,7 +145,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 01, 2026 01:03 AM IST",
+ "updated": "Dec 02, 2026 02:02 AM IST",
  "indies": [
   {
    "t": "Dressmaker",
@@ -175,21 +157,21 @@
    "cur": "INR"
   },
   {
-   "t": "RimWorld",
-   "u": "https://store.steampowered.com/app/294100",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
-   "orig": 150000,
-   "price": 120000,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
    "t": "Am I Nima",
    "u": "https://store.steampowered.com/app/3224600",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
    "orig": 90900,
    "price": 81800,
    "off": 10,
+   "cur": "INR"
+  },
+  {
+   "t": "RimWorld",
+   "u": "https://store.steampowered.com/app/294100",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+   "orig": 150000,
+   "price": 120000,
+   "off": 20,
    "cur": "INR"
   },
   {
@@ -211,29 +193,29 @@
    "cur": "INR"
   },
   {
-   "t": "Dispatch",
-   "u": "https://store.steampowered.com/app/2592160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1792683942",
-   "orig": 130000,
-   "price": 104000,
+   "t": "CRYMELIGHT",
+   "u": "https://store.steampowered.com/app/3891160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/94a480b65a72e911aaff1914891be42832db28d9/header.jpg?t=1796128122",
+   "orig": 91500,
+   "price": 73200,
    "off": 20,
    "cur": "INR"
   },
   {
-   "t": "Hades II",
-   "u": "https://store.steampowered.com/app/1145350",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265",
-   "orig": 130000,
-   "price": 91000,
-   "off": 30,
+   "t": "Reshine",
+   "u": "https://store.steampowered.com/app/4253570",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
+   "orig": 44900,
+   "price": 35900,
+   "off": 20,
    "cur": "INR"
   },
   {
-   "t": "Cuphead",
-   "u": "https://store.steampowered.com/app/268910",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
-   "orig": 56500,
-   "price": 39500,
+   "t": "Hotel Architect",
+   "u": "https://store.steampowered.com/app/1602000",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/70f22c5643c343c9ceeffaaec5e99111b16207e4/header_alt_assets_10.jpg?t=1796038333",
+   "orig": 134900,
+   "price": 94400,
    "off": 30,
    "cur": "INR"
   }
