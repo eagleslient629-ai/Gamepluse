@@ -10,15 +10,6 @@
    "cur": "INR"
   },
   {
-   "t": "Half-Life: Alyx",
-   "u": "https://store.steampowered.com/app/546560",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
-   "orig": 299900,
-   "price": 75000,
-   "off": 75,
-   "cur": "INR"
-  },
-  {
    "t": "Cyberpunk 2077",
    "u": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
@@ -82,6 +73,15 @@
    "cur": "INR"
   },
   {
+   "t": "Hela: of Mice & Magic",
+   "u": "https://store.steampowered.com/app/3161310",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796310992",
+   "orig": 169900,
+   "price": 144400,
+   "off": 15,
+   "cur": "INR"
+  },
+  {
    "t": "HUNGER",
    "u": "https://store.steampowered.com/app/1752080",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
@@ -95,7 +95,7 @@
   {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796390072",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
    "orig": 419900,
    "price": 419900,
    "off": 0,
@@ -111,6 +111,15 @@
    "cur": "INR"
   },
   {
+   "t": "Red Dead Redemption 2",
+   "u": "https://store.steampowered.com/app/1174180",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "orig": 499900,
+   "price": 124900,
+   "off": 75,
+   "cur": "INR"
+  },
+  {
    "t": "HUNGER",
    "u": "https://store.steampowered.com/app/1752080",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
@@ -120,21 +129,30 @@
    "cur": "INR"
   },
   {
-   "t": "AetherCycle",
-   "u": "https://store.steampowered.com/app/4504970",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4504970/19f9d20d529582ed0fd4a02fff8d879e609754ce/header.jpg?t=1796407291",
-   "orig": 77900,
-   "price": 62300,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
    "t": "Resident Evil Requiem",
    "u": "https://store.steampowered.com/app/3764200",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
    "orig": 439900,
    "price": 250700,
    "off": 43,
+   "cur": "INR"
+  },
+  {
+   "t": "Grand Theft Auto V Enhanced",
+   "u": "https://store.steampowered.com/app/3240220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "orig": 374900,
+   "price": 164900,
+   "off": 56,
+   "cur": "INR"
+  },
+  {
+   "t": "Grand Theft Auto V Enhanced",
+   "u": "https://store.steampowered.com/app/3240220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "orig": 374900,
+   "price": 164900,
+   "off": 56,
    "cur": "INR"
   }
  ],
@@ -147,7 +165,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 05, 2026 01:07 AM IST",
+ "updated": "Dec 06, 2026 12:54 AM IST",
  "indies": [
   {
    "t": "Dirt Town",
@@ -168,20 +186,29 @@
    "cur": "INR"
   },
   {
-   "t": "Satisfactory",
-   "u": "https://store.steampowered.com/app/526870",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-   "orig": 160000,
-   "price": 112000,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
    "t": "Palworld",
    "u": "https://store.steampowered.com/app/1623730",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
    "orig": 130000,
    "price": 91000,
+   "off": 30,
+   "cur": "INR"
+  },
+  {
+   "t": "DungeonBox",
+   "u": "https://store.steampowered.com/app/3788110",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
+   "orig": 129900,
+   "price": 116900,
+   "off": 10,
+   "cur": "INR"
+  },
+  {
+   "t": "Satisfactory",
+   "u": "https://store.steampowered.com/app/526870",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+   "orig": 160000,
+   "price": 112000,
    "off": 30,
    "cur": "INR"
   },
@@ -195,21 +222,12 @@
    "cur": "INR"
   },
   {
-   "t": "DungeonBox",
-   "u": "https://store.steampowered.com/app/3788110",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
-   "orig": 129900,
-   "price": 116900,
-   "off": 10,
-   "cur": "INR"
-  },
-  {
-   "t": "Am I Nima",
-   "u": "https://store.steampowered.com/app/3224600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
-   "orig": 90900,
-   "price": 81800,
-   "off": 10,
+   "t": "SHRED A BILLION",
+   "u": "https://store.steampowered.com/app/5472080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
    "cur": "INR"
   },
   {
