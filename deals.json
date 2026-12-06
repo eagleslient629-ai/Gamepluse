@@ -19,6 +19,15 @@
    "cur": "INR"
   },
   {
+   "t": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+   "u": "https://store.steampowered.com/app/1412913",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
+   "orig": 440000,
+   "price": 154000,
+   "off": 65,
+   "cur": "INR"
+  },
+  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -55,15 +64,6 @@
    "cur": "INR"
   },
   {
-   "t": "PRAGMATA",
-   "u": "https://store.steampowered.com/app/3357650",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-   "orig": 379900,
-   "price": 250700,
-   "off": 34,
-   "cur": "INR"
-  },
-  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -73,12 +73,12 @@
    "cur": "INR"
   },
   {
-   "t": "Hela: of Mice & Magic",
-   "u": "https://store.steampowered.com/app/3161310",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796310992",
-   "orig": 169900,
-   "price": 144400,
-   "off": 15,
+   "t": "Jibbers",
+   "u": "https://store.steampowered.com/app/4314170",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
    "cur": "INR"
   },
   {
@@ -102,6 +102,15 @@
    "cur": "INR"
   },
   {
+   "t": "Jibbers",
+   "u": "https://store.steampowered.com/app/4314170",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -120,24 +129,6 @@
    "cur": "INR"
   },
   {
-   "t": "HUNGER",
-   "u": "https://store.steampowered.com/app/1752080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "orig": 129900,
-   "price": 116900,
-   "off": 10,
-   "cur": "INR"
-  },
-  {
-   "t": "Resident Evil Requiem",
-   "u": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "orig": 439900,
-   "price": 250700,
-   "off": 43,
-   "cur": "INR"
-  },
-  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -153,6 +144,15 @@
    "orig": 374900,
    "price": 164900,
    "off": 56,
+   "cur": "INR"
+  },
+  {
+   "t": "Cyberpunk 2077: Ultimate Edition",
+   "u": "https://store.steampowered.com/app/32470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
+   "orig": 449800,
+   "price": 165400,
+   "off": 60,
    "cur": "INR"
   }
  ],
@@ -165,12 +165,21 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 06, 2026 12:54 AM IST",
+ "updated": "Dec 07, 2026 12:55 AM IST",
  "indies": [
   {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Jibbers",
+   "u": "https://store.steampowered.com/app/4314170",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
    "orig": 129900,
    "price": 103900,
    "off": 20,
@@ -186,6 +195,15 @@
    "cur": "INR"
   },
   {
+   "t": "Dressmaker",
+   "u": "https://store.steampowered.com/app/4019220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796307568",
+   "orig": 71900,
+   "price": 57500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Palworld",
    "u": "https://store.steampowered.com/app/1623730",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
@@ -195,30 +213,12 @@
    "cur": "INR"
   },
   {
-   "t": "DungeonBox",
-   "u": "https://store.steampowered.com/app/3788110",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
-   "orig": 129900,
-   "price": 116900,
-   "off": 10,
-   "cur": "INR"
-  },
-  {
    "t": "Satisfactory",
    "u": "https://store.steampowered.com/app/526870",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
    "orig": 160000,
    "price": 112000,
    "off": 30,
-   "cur": "INR"
-  },
-  {
-   "t": "Dressmaker",
-   "u": "https://store.steampowered.com/app/4019220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796307568",
-   "orig": 71900,
-   "price": 57500,
-   "off": 20,
    "cur": "INR"
   },
   {
