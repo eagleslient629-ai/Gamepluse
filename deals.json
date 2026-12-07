@@ -1,15 +1,6 @@
 {
  "steam": [
   {
-   "t": "Red Dead Redemption 2",
-   "u": "https://store.steampowered.com/app/1174180",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "orig": 499900,
-   "price": 124900,
-   "off": 75,
-   "cur": "INR"
-  },
-  {
    "t": "Cyberpunk 2077",
    "u": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
@@ -19,29 +10,11 @@
    "cur": "INR"
   },
   {
-   "t": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-   "u": "https://store.steampowered.com/app/1412913",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-   "orig": 440000,
-   "price": 154000,
-   "off": 65,
-   "cur": "INR"
-  },
-  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 374900,
-   "price": 164900,
-   "off": 56,
-   "cur": "INR"
-  },
-  {
-   "t": "007 First Light",
-   "u": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
-   "orig": 349900,
-   "price": 174900,
+   "orig": 249900,
+   "price": 124900,
    "off": 50,
    "cur": "INR"
   },
@@ -55,11 +28,11 @@
    "cur": "INR"
   },
   {
-   "t": "Split Fiction",
-   "u": "https://store.steampowered.com/app/2001120",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
-   "orig": 249900,
-   "price": 149900,
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 68900,
    "off": 40,
    "cur": "INR"
   },
@@ -73,11 +46,38 @@
    "cur": "INR"
   },
   {
+   "t": "Unharvest",
+   "u": "https://store.steampowered.com/app/5138990",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796659230",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "TROLLHEIM: GNOMES",
+   "u": "https://store.steampowered.com/app/4139890",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796672621",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Jibbers",
    "u": "https://store.steampowered.com/app/4314170",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
    "orig": 129900,
    "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Queen's Domain",
+   "u": "https://store.steampowered.com/app/1799840",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
+   "orig": 109900,
+   "price": 87900,
    "off": 20,
    "cur": "INR"
   },
@@ -93,21 +93,30 @@
  ],
  "trending": [
   {
+   "t": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+   "u": "https://store.steampowered.com/app/5026150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026150/7b390d6d34ec1f5d189d6cd64dc91c4f76854487/header.jpg?t=1796662464",
+   "orig": 99900,
+   "price": 99900,
+   "off": 0,
+   "cur": "INR"
+  },
+  {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796659705",
    "orig": 419900,
    "price": 419900,
    "off": 0,
    "cur": "INR"
   },
   {
-   "t": "Jibbers",
-   "u": "https://store.steampowered.com/app/4314170",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
+   "t": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
+   "u": "https://store.steampowered.com/app/5026140",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026140/6f19f0cdfa81fee32f82b00b27e22067e0c63804/header.jpg?t=1796662529",
+   "orig": 64900,
+   "price": 64900,
+   "off": 0,
    "cur": "INR"
   },
   {
@@ -120,39 +129,12 @@
    "cur": "INR"
   },
   {
-   "t": "Red Dead Redemption 2",
-   "u": "https://store.steampowered.com/app/1174180",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "orig": 499900,
+   "t": "Grand Theft Auto V Enhanced",
+   "u": "https://store.steampowered.com/app/3240220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "orig": 249900,
    "price": 124900,
-   "off": 75,
-   "cur": "INR"
-  },
-  {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 374900,
-   "price": 164900,
-   "off": 56,
-   "cur": "INR"
-  },
-  {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 374900,
-   "price": 164900,
-   "off": 56,
-   "cur": "INR"
-  },
-  {
-   "t": "Cyberpunk 2077: Ultimate Edition",
-   "u": "https://store.steampowered.com/app/32470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
-   "orig": 449800,
-   "price": 165400,
-   "off": 60,
+   "off": 50,
    "cur": "INR"
   }
  ],
@@ -165,7 +147,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 07, 2026 12:55 AM IST",
+ "updated": "Dec 08, 2026 01:25 AM IST",
  "indies": [
   {
    "t": "Dirt Town",
@@ -186,9 +168,27 @@
    "cur": "INR"
   },
   {
+   "t": "Unharvest",
+   "u": "https://store.steampowered.com/app/5138990",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796659230",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "TROLLHEIM: GNOMES",
+   "u": "https://store.steampowered.com/app/4139890",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796672621",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Lost Bitcoin",
    "u": "https://store.steampowered.com/app/5427110",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796397098",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
    "orig": 40900,
    "price": 32700,
    "off": 20,
@@ -204,38 +204,20 @@
    "cur": "INR"
   },
   {
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 68900,
+   "off": 40,
+   "cur": "INR"
+  },
+  {
    "t": "Palworld",
    "u": "https://store.steampowered.com/app/1623730",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
    "orig": 130000,
    "price": 91000,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
-   "t": "Satisfactory",
-   "u": "https://store.steampowered.com/app/526870",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
-   "orig": 160000,
-   "price": 112000,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
-   "t": "SHRED A BILLION",
-   "u": "https://store.steampowered.com/app/5472080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
-   "orig": 36900,
-   "price": 29500,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Phasmophobia",
-   "u": "https://store.steampowered.com/app/739630",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
-   "orig": 89900,
-   "price": 62900,
    "off": 30,
    "cur": "INR"
   }
