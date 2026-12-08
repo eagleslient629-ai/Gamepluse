@@ -10,11 +10,29 @@
    "cur": "INR"
   },
   {
+   "t": "Red Dead Redemption",
+   "u": "https://store.steampowered.com/app/2668510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+   "orig": 379900,
+   "price": 151900,
+   "off": 60,
+   "cur": "INR"
+  },
+  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "orig": 249900,
    "price": 124900,
+   "off": 50,
+   "cur": "INR"
+  },
+  {
+   "t": "Hollow Knight",
+   "u": "https://store.steampowered.com/app/367520",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+   "orig": 69000,
+   "price": 34500,
    "off": 50,
    "cur": "INR"
   },
@@ -37,95 +55,59 @@
    "cur": "INR"
   },
   {
+   "t": "Hollow Knight: Silksong",
+   "u": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+   "orig": 88000,
+   "price": 66000,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
    "orig": 129900,
    "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Unharvest",
-   "u": "https://store.steampowered.com/app/5138990",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796659230",
-   "orig": 36900,
-   "price": 29500,
    "off": 20,
    "cur": "INR"
   },
   {
    "t": "TROLLHEIM: GNOMES",
    "u": "https://store.steampowered.com/app/4139890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796672621",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
    "orig": 129900,
    "price": 103900,
    "off": 20,
    "cur": "INR"
   },
   {
-   "t": "Jibbers",
-   "u": "https://store.steampowered.com/app/4314170",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Queen's Domain",
-   "u": "https://store.steampowered.com/app/1799840",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
-   "orig": 109900,
-   "price": 87900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "HUNGER",
-   "u": "https://store.steampowered.com/app/1752080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "orig": 129900,
-   "price": 116900,
+   "t": "Guns of Eschaton",
+   "u": "https://store.steampowered.com/app/3734220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
+   "orig": 279900,
+   "price": 251900,
    "off": 10,
    "cur": "INR"
   }
  ],
  "trending": [
   {
-   "t": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
-   "u": "https://store.steampowered.com/app/5026150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026150/7b390d6d34ec1f5d189d6cd64dc91c4f76854487/header.jpg?t=1796662464",
-   "orig": 99900,
-   "price": 99900,
+   "t": "Drunken Goddess Reflux",
+   "u": "https://store.steampowered.com/app/4150720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796749899",
+   "orig": 18900,
+   "price": 18900,
    "off": 0,
    "cur": "INR"
   },
   {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796659705",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796742387",
    "orig": 419900,
    "price": 419900,
    "off": 0,
-   "cur": "INR"
-  },
-  {
-   "t": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
-   "u": "https://store.steampowered.com/app/5026140",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026140/6f19f0cdfa81fee32f82b00b27e22067e0c63804/header.jpg?t=1796662529",
-   "orig": 64900,
-   "price": 64900,
-   "off": 0,
-   "cur": "INR"
-  },
-  {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
    "cur": "INR"
   },
   {
@@ -135,6 +117,15 @@
    "orig": 249900,
    "price": 124900,
    "off": 50,
+   "cur": "INR"
+  },
+  {
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 68900,
+   "off": 40,
    "cur": "INR"
   }
  ],
@@ -147,62 +138,8 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 08, 2026 01:25 AM IST",
+ "updated": "Dec 09, 2026 12:59 AM IST",
  "indies": [
-  {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Jibbers",
-   "u": "https://store.steampowered.com/app/4314170",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/0c479b7ecf6f401396fb98d9c76dae34a962ec7c/header.jpg?t=1796576440",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Unharvest",
-   "u": "https://store.steampowered.com/app/5138990",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796659230",
-   "orig": 36900,
-   "price": 29500,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "TROLLHEIM: GNOMES",
-   "u": "https://store.steampowered.com/app/4139890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796672621",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Lost Bitcoin",
-   "u": "https://store.steampowered.com/app/5427110",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
-   "orig": 40900,
-   "price": 32700,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Dressmaker",
-   "u": "https://store.steampowered.com/app/4019220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796307568",
-   "orig": 71900,
-   "price": 57500,
-   "off": 20,
-   "cur": "INR"
-  },
   {
    "t": "Project Zomboid",
    "u": "https://store.steampowered.com/app/108600",
@@ -213,12 +150,66 @@
    "cur": "INR"
   },
   {
-   "t": "Palworld",
-   "u": "https://store.steampowered.com/app/1623730",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
-   "orig": 130000,
-   "price": 91000,
-   "off": 30,
+   "t": "Hollow Knight: Silksong",
+   "u": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+   "orig": 88000,
+   "price": 66000,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
+   "t": "Hollow Knight",
+   "u": "https://store.steampowered.com/app/367520",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+   "orig": 69000,
+   "price": 34500,
+   "off": 50,
+   "cur": "INR"
+  },
+  {
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Gunfire Reborn",
+   "u": "https://store.steampowered.com/app/1217060",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/88cd30392a3430cebf6d28be76db2f886ea7af25/header_alt_assets_1.jpg?t=1796718463",
+   "orig": 86900,
+   "price": 47700,
+   "off": 45,
+   "cur": "INR"
+  },
+  {
+   "t": "TROLLHEIM: GNOMES",
+   "u": "https://store.steampowered.com/app/4139890",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Gunfire Reborn - Lunar Melody",
+   "u": "https://store.steampowered.com/app/5301730",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301730/aaa54ca3dd8503a13618176b75c8d31fe265f4fc/header.jpg?t=1796704683",
+   "orig": 34900,
+   "price": 31400,
+   "off": 10,
+   "cur": "INR"
+  },
+  {
+   "t": "Unharvest",
+   "u": "https://store.steampowered.com/app/5138990",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796674799",
+   "orig": 36900,
+   "price": 29500,
+   "off": 20,
    "cur": "INR"
   }
  ]
