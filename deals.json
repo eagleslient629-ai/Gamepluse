@@ -82,11 +82,11 @@
    "cur": "INR"
   },
   {
-   "t": "Guns of Eschaton",
-   "u": "https://store.steampowered.com/app/3734220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
-   "orig": 279900,
-   "price": 251900,
+   "t": "HUNGER",
+   "u": "https://store.steampowered.com/app/1752080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+   "orig": 129900,
+   "price": 116900,
    "off": 10,
    "cur": "INR"
   }
@@ -95,37 +95,55 @@
   {
    "t": "Drunken Goddess Reflux",
    "u": "https://store.steampowered.com/app/4150720",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796749899",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
    "orig": 18900,
    "price": 18900,
    "off": 0,
    "cur": "INR"
   },
   {
+   "t": "Warframe: Kullervo Prime Access - Complete",
+   "u": "https://store.steampowered.com/app/102259",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/102259/10pjhdwtkvnlju8u/762ee52dd33fdb95a46372340b7ff7e06d5f2790/header_ratio.jpg?t=1796832658",
+   "orig": 739900,
+   "price": 739900,
+   "off": 0,
+   "cur": "INR"
+  },
+  {
+   "t": "Professor Layton and the New World of Steam",
+   "u": "https://store.steampowered.com/app/3384600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796829310",
+   "orig": 541000,
+   "price": 541000,
+   "off": 0,
+   "cur": "INR"
+  },
+  {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796742387",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796830479",
    "orig": 419900,
    "price": 419900,
    "off": 0,
    "cur": "INR"
   },
   {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 249900,
-   "price": 124900,
-   "off": 50,
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
    "cur": "INR"
   },
   {
-   "t": "Project Zomboid",
-   "u": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "orig": 114900,
-   "price": 68900,
-   "off": 40,
+   "t": "SPECIAL DARLING EDITION",
+   "u": "https://store.steampowered.com/app/105995",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/105995/qfcbka7ku661pt8u/b80b6367e0139f67d1da7d3605462ef30acff3d9/header_ratio.jpg?t=1796705881",
+   "orig": 78700,
+   "price": 62900,
+   "off": 0,
    "cur": "INR"
   }
  ],
@@ -138,8 +156,17 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 09, 2026 12:59 AM IST",
+ "updated": "Dec 10, 2026 01:01 AM IST",
  "indies": [
+  {
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
   {
    "t": "Project Zomboid",
    "u": "https://store.steampowered.com/app/108600",
@@ -159,21 +186,21 @@
    "cur": "INR"
   },
   {
+   "t": "Wartales",
+   "u": "https://store.steampowered.com/app/1527950",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/132ee94bb0582556c0882c9576f4bdddddc158bd/header_alt_assets_11.jpg?t=1796825500",
+   "orig": 196800,
+   "price": 55100,
+   "off": 72,
+   "cur": "INR"
+  },
+  {
    "t": "Hollow Knight",
    "u": "https://store.steampowered.com/app/367520",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
    "orig": 69000,
    "price": 34500,
    "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
    "cur": "INR"
   },
   {
@@ -195,21 +222,12 @@
    "cur": "INR"
   },
   {
-   "t": "Gunfire Reborn - Lunar Melody",
-   "u": "https://store.steampowered.com/app/5301730",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5301730/aaa54ca3dd8503a13618176b75c8d31fe265f4fc/header.jpg?t=1796704683",
-   "orig": 34900,
-   "price": 31400,
+   "t": "Wartales - Expansion: Knights of Fardensa",
+   "u": "https://store.steampowered.com/app/5473430",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473430/17083a1d6b3b84be880b4fa14db3c0ab06ce828c/header.jpg?t=1796825246",
+   "orig": 118000,
+   "price": 106200,
    "off": 10,
-   "cur": "INR"
-  },
-  {
-   "t": "Unharvest",
-   "u": "https://store.steampowered.com/app/5138990",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796674799",
-   "orig": 36900,
-   "price": 29500,
-   "off": 20,
    "cur": "INR"
   }
  ]
