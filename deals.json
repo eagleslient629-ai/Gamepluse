@@ -1,21 +1,30 @@
 {
  "steam": [
   {
-   "t": "Cyberpunk 2077",
-   "u": "https://store.steampowered.com/app/1091500",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+   "t": "Dying Light 2: Reloaded Edition",
+   "u": "https://store.steampowered.com/app/129576",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "orig": 299900,
-   "price": 89900,
-   "off": 70,
+   "price": 29900,
+   "off": 90,
    "cur": "INR"
   },
   {
-   "t": "Red Dead Redemption",
-   "u": "https://store.steampowered.com/app/2668510",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
-   "orig": 379900,
-   "price": 151900,
-   "off": 60,
+   "t": "Spyro™ Reignited Trilogy",
+   "u": "https://store.steampowered.com/app/996580",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+   "orig": 359900,
+   "price": 35900,
+   "off": 90,
+   "cur": "INR"
+  },
+  {
+   "t": "Cyberpunk 2077",
+   "u": "https://store.steampowered.com/app/1091500",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+   "orig": 299900,
+   "price": 89900,
+   "off": 70,
    "cur": "INR"
   },
   {
@@ -24,15 +33,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "orig": 249900,
    "price": 124900,
-   "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Hollow Knight",
-   "u": "https://store.steampowered.com/app/367520",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-   "orig": 69000,
-   "price": 34500,
    "off": 50,
    "cur": "INR"
   },
@@ -55,11 +55,11 @@
    "cur": "INR"
   },
   {
-   "t": "Hollow Knight: Silksong",
-   "u": "https://store.steampowered.com/app/1030300",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-   "orig": 88000,
-   "price": 66000,
+   "t": "10 Million Pixels",
+   "u": "https://store.steampowered.com/app/4738100",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1796929129",
+   "orig": 40900,
+   "price": 30600,
    "off": 25,
    "cur": "INR"
   },
@@ -73,21 +73,21 @@
    "cur": "INR"
   },
   {
-   "t": "TROLLHEIM: GNOMES",
-   "u": "https://store.steampowered.com/app/4139890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
+   "t": "Meltdown Crew",
+   "u": "https://store.steampowered.com/app/4824220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796918418",
+   "orig": 71900,
+   "price": 61100,
+   "off": 15,
    "cur": "INR"
   },
   {
-   "t": "HUNGER",
-   "u": "https://store.steampowered.com/app/1752080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "orig": 129900,
-   "price": 116900,
-   "off": 10,
+   "t": "Abyssal Lapidary",
+   "u": "https://store.steampowered.com/app/3797790",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
+   "orig": 90900,
+   "price": 79900,
+   "off": 12,
    "cur": "INR"
   }
  ],
@@ -102,30 +102,30 @@
    "cur": "INR"
   },
   {
-   "t": "Warframe: Kullervo Prime Access - Complete",
-   "u": "https://store.steampowered.com/app/102259",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/102259/10pjhdwtkvnlju8u/762ee52dd33fdb95a46372340b7ff7e06d5f2790/header_ratio.jpg?t=1796832658",
-   "orig": 739900,
-   "price": 739900,
-   "off": 0,
-   "cur": "INR"
-  },
-  {
-   "t": "Professor Layton and the New World of Steam",
-   "u": "https://store.steampowered.com/app/3384600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7ca8815e48a947c0b2890a56fb115f03d1cf02c9/header.jpg?t=1796829310",
-   "orig": 541000,
-   "price": 541000,
+   "t": "Citystate Metropolis",
+   "u": "https://store.steampowered.com/app/2828020",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1796920160",
+   "orig": 149900,
+   "price": 149900,
    "off": 0,
    "cur": "INR"
   },
   {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796830479",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
    "orig": 419900,
    "price": 419900,
    "off": 0,
+   "cur": "INR"
+  },
+  {
+   "t": "Cyberpunk 2077: Ultimate Edition",
+   "u": "https://store.steampowered.com/app/32470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
+   "orig": 449800,
+   "price": 165400,
+   "off": 60,
    "cur": "INR"
   },
   {
@@ -136,28 +136,28 @@
    "price": 103900,
    "off": 20,
    "cur": "INR"
-  },
-  {
-   "t": "SPECIAL DARLING EDITION",
-   "u": "https://store.steampowered.com/app/105995",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/105995/qfcbka7ku661pt8u/b80b6367e0139f67d1da7d3605462ef30acff3d9/header_ratio.jpg?t=1796705881",
-   "orig": 78700,
-   "price": 62900,
-   "off": 0,
-   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Strange Antiquities",
-   "u": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
-   "img": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-   "orig": 63900,
+   "t": "Skull and Bones Deluxe Edition",
+   "u": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 10, 2026 01:01 AM IST",
+ "updated": "Dec 11, 2026 01:26 AM IST",
  "indies": [
+  {
+   "t": "Abyssal Lapidary",
+   "u": "https://store.steampowered.com/app/3797790",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
+   "orig": 90900,
+   "price": 79900,
+   "off": 12,
+   "cur": "INR"
+  },
   {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
@@ -186,6 +186,15 @@
    "cur": "INR"
   },
   {
+   "t": "Rust",
+   "u": "https://store.steampowered.com/app/252490",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+   "orig": 188900,
+   "price": 94400,
+   "off": 50,
+   "cur": "INR"
+  },
+  {
    "t": "Wartales",
    "u": "https://store.steampowered.com/app/1527950",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/132ee94bb0582556c0882c9576f4bdddddc158bd/header_alt_assets_11.jpg?t=1796825500",
@@ -204,30 +213,12 @@
    "cur": "INR"
   },
   {
-   "t": "Gunfire Reborn",
-   "u": "https://store.steampowered.com/app/1217060",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/88cd30392a3430cebf6d28be76db2f886ea7af25/header_alt_assets_1.jpg?t=1796718463",
-   "orig": 86900,
-   "price": 47700,
-   "off": 45,
-   "cur": "INR"
-  },
-  {
-   "t": "TROLLHEIM: GNOMES",
-   "u": "https://store.steampowered.com/app/4139890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Wartales - Expansion: Knights of Fardensa",
-   "u": "https://store.steampowered.com/app/5473430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473430/17083a1d6b3b84be880b4fa14db3c0ab06ce828c/header.jpg?t=1796825246",
-   "orig": 118000,
-   "price": 106200,
-   "off": 10,
+   "t": "No Man's Sky",
+   "u": "https://store.steampowered.com/app/275850",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+   "orig": 240000,
+   "price": 96000,
+   "off": 60,
    "cur": "INR"
   }
  ]
