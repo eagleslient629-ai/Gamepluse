@@ -3,7 +3,7 @@
   {
    "t": "Spyro™ Reignited Trilogy",
    "u": "https://store.steampowered.com/app/996580",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
    "orig": 359900,
    "price": 35900,
    "off": 90,
@@ -19,15 +19,6 @@
    "cur": "INR"
   },
   {
-   "t": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "u": "https://store.steampowered.com/app/1888160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-   "orig": 359900,
-   "price": 179900,
-   "off": 50,
-   "cur": "INR"
-  },
-  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -37,11 +28,11 @@
    "cur": "INR"
   },
   {
-   "t": "007 First Light",
-   "u": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
-   "orig": 400000,
-   "price": 200000,
+   "t": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "u": "https://store.steampowered.com/app/1888160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "orig": 359900,
+   "price": 179900,
    "off": 50,
    "cur": "INR"
   },
@@ -82,6 +73,15 @@
    "cur": "INR"
   },
   {
+   "t": "Hollow Knight: Silksong",
+   "u": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+   "orig": 88000,
+   "price": 66000,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -93,30 +93,12 @@
  ],
  "trending": [
   {
-   "t": "Project Zomboid",
-   "u": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "orig": 114900,
-   "price": 68900,
-   "off": 40,
-   "cur": "INR"
-  },
-  {
    "t": "Drunken Goddess Reflux",
    "u": "https://store.steampowered.com/app/4150720",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
    "orig": 18900,
    "price": 18900,
    "off": 0,
-   "cur": "INR"
-  },
-  {
-   "t": "BioShock: Legacy Collection",
-   "u": "https://store.steampowered.com/app/1417",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/1417/vojshx5qg54jyp9p/b422e0e460a2c21eb543898b4442b822e669c912/header_ratio.jpg?t=1796953167",
-   "orig": 299700,
-   "price": 37700,
-   "off": 78,
    "cur": "INR"
   },
   {
@@ -129,21 +111,30 @@
    "cur": "INR"
   },
   {
-   "t": "ACE COMBAT 8: WINGS OF THEVE",
-   "u": "https://store.steampowered.com/app/2288340",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-   "orig": 399900,
-   "price": 279900,
-   "off": 30,
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
    "cur": "INR"
   },
   {
-   "t": "Witchfire",
-   "u": "https://store.steampowered.com/app/3156770",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-   "orig": 160000,
-   "price": 112000,
-   "off": 30,
+   "t": "BioShock: Legacy Collection",
+   "u": "https://store.steampowered.com/app/1417",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/1417/vojshx5qg54jyp9p/b422e0e460a2c21eb543898b4442b822e669c912/header_ratio.jpg?t=1797028232",
+   "orig": 299700,
+   "price": 37700,
+   "off": 78,
+   "cur": "INR"
+  },
+  {
+   "t": "Grand Theft Auto V Enhanced",
+   "u": "https://store.steampowered.com/app/3240220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "orig": 249900,
+   "price": 124900,
+   "off": 50,
    "cur": "INR"
   }
  ],
@@ -156,15 +147,24 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 12, 2026 01:24 AM IST",
+ "updated": "Dec 13, 2026 01:14 AM IST",
  "indies": [
   {
-   "t": "Project Zomboid",
-   "u": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "orig": 114900,
-   "price": 68900,
-   "off": 40,
+   "t": "ASTRONEER",
+   "u": "https://store.steampowered.com/app/361420",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+   "orig": 149900,
+   "price": 14900,
+   "off": 90,
+   "cur": "INR"
+  },
+  {
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
    "cur": "INR"
   },
   {
@@ -177,15 +177,6 @@
    "cur": "INR"
   },
   {
-   "t": "ASTRONEER",
-   "u": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-   "orig": 149900,
-   "price": 14900,
-   "off": 90,
-   "cur": "INR"
-  },
-  {
    "t": "Hollow Knight: Silksong",
    "u": "https://store.steampowered.com/app/1030300",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
@@ -195,21 +186,21 @@
    "cur": "INR"
   },
   {
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 68900,
+   "off": 40,
+   "cur": "INR"
+  },
+  {
    "t": "Abyssal Lapidary",
    "u": "https://store.steampowered.com/app/3797790",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
    "orig": 90900,
    "price": 79900,
    "off": 12,
-   "cur": "INR"
-  },
-  {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
    "cur": "INR"
   },
   {
