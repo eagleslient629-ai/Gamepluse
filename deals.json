@@ -55,20 +55,20 @@
    "cur": "INR"
   },
   {
-   "t": "ACE COMBAT 8: WINGS OF THEVE",
-   "u": "https://store.steampowered.com/app/2288340",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-   "orig": 399900,
-   "price": 279900,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
    "t": "Witchfire",
    "u": "https://store.steampowered.com/app/3156770",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
    "orig": 160000,
    "price": 112000,
+   "off": 30,
+   "cur": "INR"
+  },
+  {
+   "t": "ACE COMBAT 8: WINGS OF THEVE",
+   "u": "https://store.steampowered.com/app/2288340",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+   "orig": 399900,
+   "price": 279900,
    "off": 30,
    "cur": "INR"
   },
@@ -102,15 +102,6 @@
    "cur": "INR"
   },
   {
-   "t": "Warhammer 40,000: Dawn of War IV",
-   "u": "https://store.steampowered.com/app/2272360",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
-   "orig": 419900,
-   "price": 419900,
-   "off": 0,
-   "cur": "INR"
-  },
-  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -120,12 +111,30 @@
    "cur": "INR"
   },
   {
+   "t": "Warhammer 40,000: Dawn of War IV",
+   "u": "https://store.steampowered.com/app/2272360",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
+   "orig": 419900,
+   "price": 419900,
+   "off": 0,
+   "cur": "INR"
+  },
+  {
    "t": "BioShock: Legacy Collection",
    "u": "https://store.steampowered.com/app/1417",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/1417/vojshx5qg54jyp9p/b422e0e460a2c21eb543898b4442b822e669c912/header_ratio.jpg?t=1797028232",
    "orig": 299700,
    "price": 37700,
    "off": 78,
+   "cur": "INR"
+  },
+  {
+   "t": "Resident Evil Requiem",
+   "u": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "orig": 439900,
+   "price": 250700,
+   "off": 43,
    "cur": "INR"
   },
   {
@@ -147,8 +156,17 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 13, 2026 01:14 AM IST",
+ "updated": "Dec 14, 2026 01:12 AM IST",
  "indies": [
+  {
+   "t": "Dirt Town",
+   "u": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "orig": 129900,
+   "price": 103900,
+   "off": 20,
+   "cur": "INR"
+  },
   {
    "t": "ASTRONEER",
    "u": "https://store.steampowered.com/app/361420",
@@ -159,12 +177,21 @@
    "cur": "INR"
   },
   {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
+   "t": "Abyssal Lapidary",
+   "u": "https://store.steampowered.com/app/3797790",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
+   "orig": 90900,
+   "price": 79900,
+   "off": 12,
+   "cur": "INR"
+  },
+  {
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 68900,
+   "off": 40,
    "cur": "INR"
   },
   {
@@ -186,24 +213,6 @@
    "cur": "INR"
   },
   {
-   "t": "Project Zomboid",
-   "u": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "orig": 114900,
-   "price": 68900,
-   "off": 40,
-   "cur": "INR"
-  },
-  {
-   "t": "Abyssal Lapidary",
-   "u": "https://store.steampowered.com/app/3797790",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796899207",
-   "orig": 90900,
-   "price": 79900,
-   "off": 12,
-   "cur": "INR"
-  },
-  {
    "t": "Hollow Knight",
    "u": "https://store.steampowered.com/app/367520",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
@@ -213,12 +222,12 @@
    "cur": "INR"
   },
   {
-   "t": "How to Fish",
-   "u": "https://store.steampowered.com/app/4001890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
-   "orig": 35900,
-   "price": 22200,
-   "off": 38,
+   "t": "Palworld",
+   "u": "https://store.steampowered.com/app/1623730",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+   "orig": 130000,
+   "price": 91000,
+   "off": 30,
    "cur": "INR"
   }
  ]
