@@ -1,20 +1,20 @@
 {
  "steam": [
   {
-   "t": "ICARUS",
-   "u": "https://store.steampowered.com/app/1149460",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-   "orig": 160000,
-   "price": 16000,
-   "off": 90,
-   "cur": "INR"
-  },
-  {
    "t": "Dying Light 2: Reloaded Edition",
    "u": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "orig": 299900,
    "price": 29900,
+   "off": 90,
+   "cur": "INR"
+  },
+  {
+   "t": "ICARUS",
+   "u": "https://store.steampowered.com/app/1149460",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+   "orig": 160000,
+   "price": 16000,
    "off": 90,
    "cur": "INR"
   },
@@ -28,11 +28,11 @@
    "cur": "INR"
   },
   {
-   "t": "007 First Light",
-   "u": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
-   "orig": 400000,
-   "price": 200000,
+   "t": "Marathon",
+   "u": "https://store.steampowered.com/app/3065800",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+   "orig": 244900,
+   "price": 122400,
    "off": 50,
    "cur": "INR"
   },
@@ -55,20 +55,20 @@
    "cur": "INR"
   },
   {
-   "t": "ACE COMBAT 8: WINGS OF THEVE",
-   "u": "https://store.steampowered.com/app/2288340",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
-   "orig": 399900,
-   "price": 279900,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
    "t": "Witchfire",
    "u": "https://store.steampowered.com/app/3156770",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
    "orig": 160000,
    "price": 112000,
+   "off": 30,
+   "cur": "INR"
+  },
+  {
+   "t": "ACE COMBAT 8: WINGS OF THEVE",
+   "u": "https://store.steampowered.com/app/2288340",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+   "orig": 399900,
+   "price": 279900,
    "off": 30,
    "cur": "INR"
   },
@@ -102,15 +102,6 @@
    "cur": "INR"
   },
   {
-   "t": "American Truck Simulator - Road Trip: RAM & Dodge",
-   "u": "https://store.steampowered.com/app/3793190",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793190/86097d2005080b1600c389f4720f0912b22e09da/header.jpg?t=1797357168",
-   "orig": 39900,
-   "price": 39900,
-   "off": 0,
-   "cur": "INR"
-  },
-  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -120,12 +111,12 @@
    "cur": "INR"
   },
   {
-   "t": "Drunken Goddess Reflux",
-   "u": "https://store.steampowered.com/app/4150720",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
-   "orig": 18900,
-   "price": 18900,
-   "off": 0,
+   "t": "Resident Evil Requiem",
+   "u": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+   "orig": 439900,
+   "price": 250700,
+   "off": 43,
    "cur": "INR"
   },
   {
@@ -135,15 +126,6 @@
    "orig": 249900,
    "price": 124900,
    "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Resident Evil Requiem",
-   "u": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "orig": 439900,
-   "price": 250700,
-   "off": 43,
    "cur": "INR"
   }
  ],
@@ -156,7 +138,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Dec 16, 2026 01:23 AM IST",
+ "updated": "Dec 17, 2026 12:39 AM IST",
  "indies": [
   {
    "t": "Dirt Town",
@@ -177,18 +159,9 @@
    "cur": "INR"
   },
   {
-   "t": "Palworld",
-   "u": "https://store.steampowered.com/app/1623730",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-   "orig": 130000,
-   "price": 91000,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
    "t": "ASTRONEER",
    "u": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
    "orig": 149900,
    "price": 14900,
    "off": 90,
@@ -210,6 +183,15 @@
    "orig": 90900,
    "price": 79900,
    "off": 12,
+   "cur": "INR"
+  },
+  {
+   "t": "Palworld",
+   "u": "https://store.steampowered.com/app/1623730",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+   "orig": 130000,
+   "price": 91000,
+   "off": 30,
    "cur": "INR"
   },
   {
