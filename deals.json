@@ -1,24 +1,6 @@
 {
  "steam": [
   {
-   "t": "Dying Light 2: Reloaded Edition",
-   "u": "https://store.steampowered.com/app/129576",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "orig": 299900,
-   "price": 29900,
-   "off": 90,
-   "cur": "INR"
-  },
-  {
-   "t": "ICARUS",
-   "u": "https://store.steampowered.com/app/1149460",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-   "orig": 160000,
-   "price": 16000,
-   "off": 90,
-   "cur": "INR"
-  },
-  {
    "t": "Grand Theft Auto V Enhanced",
    "u": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -28,11 +10,11 @@
    "cur": "INR"
   },
   {
-   "t": "Marathon",
-   "u": "https://store.steampowered.com/app/3065800",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
-   "orig": 244900,
-   "price": 122400,
+   "t": "Grand Theft Auto V Enhanced",
+   "u": "https://store.steampowered.com/app/3240220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+   "orig": 249900,
+   "price": 124900,
    "off": 50,
    "cur": "INR"
   },
@@ -55,12 +37,30 @@
    "cur": "INR"
   },
   {
-   "t": "Witchfire",
-   "u": "https://store.steampowered.com/app/3156770",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-   "orig": 160000,
-   "price": 112000,
-   "off": 30,
+   "t": "Stardew Valley",
+   "u": "https://store.steampowered.com/app/413150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "orig": 47900,
+   "price": 28700,
+   "off": 40,
+   "cur": "INR"
+  },
+  {
+   "t": "ELDEN RING",
+   "u": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "orig": 359900,
+   "price": 233900,
+   "off": 35,
+   "cur": "INR"
+  },
+  {
+   "t": "Baldur's Gate 3",
+   "u": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "orig": 299900,
+   "price": 194900,
+   "off": 35,
    "cur": "INR"
   },
   {
@@ -73,6 +73,15 @@
    "cur": "INR"
   },
   {
+   "t": "Bodycam",
+   "u": "https://store.steampowered.com/app/2406770",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+   "orig": 150000,
+   "price": 112500,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
    "t": "Dirt Town",
    "u": "https://store.steampowered.com/app/5275590",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -80,18 +89,18 @@
    "price": 103900,
    "off": 20,
    "cur": "INR"
-  },
-  {
-   "t": "Standard Procedures",
-   "u": "https://store.steampowered.com/app/3585490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
-   "orig": 50900,
-   "price": 45800,
-   "off": 10,
-   "cur": "INR"
   }
  ],
  "trending": [
+  {
+   "t": "ELDEN RING",
+   "u": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "orig": 359900,
+   "price": 233900,
+   "off": 35,
+   "cur": "INR"
+  },
   {
    "t": "Defilade",
    "u": "https://store.steampowered.com/app/5246700",
@@ -102,12 +111,12 @@
    "cur": "INR"
   },
   {
-   "t": "Dirt Town",
-   "u": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "orig": 129900,
-   "price": 103900,
-   "off": 20,
+   "t": "Baldur's Gate 3",
+   "u": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "orig": 299900,
+   "price": 194900,
+   "off": 35,
    "cur": "INR"
   },
   {
@@ -120,25 +129,25 @@
    "cur": "INR"
   },
   {
-   "t": "Grand Theft Auto V Enhanced",
-   "u": "https://store.steampowered.com/app/3240220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "orig": 249900,
-   "price": 124900,
-   "off": 50,
+   "t": "Call of Duty®: Modern Warfare® 4",
+   "u": "https://store.steampowered.com/app/4435490",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+   "orig": 499900,
+   "price": 349900,
+   "off": 30,
    "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Skull and Bones Deluxe Edition",
-   "u": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
-   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "t": "My Time at Sandrock",
+   "u": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 17, 2026 12:39 AM IST",
+ "updated": "Dec 18, 2026 12:42 AM IST",
  "indies": [
   {
    "t": "Dirt Town",
@@ -147,15 +156,6 @@
    "orig": 129900,
    "price": 103900,
    "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Rust",
-   "u": "https://store.steampowered.com/app/252490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-   "orig": 188900,
-   "price": 94400,
-   "off": 50,
    "cur": "INR"
   },
   {
@@ -168,12 +168,12 @@
    "cur": "INR"
   },
   {
-   "t": "Standard Procedures",
-   "u": "https://store.steampowered.com/app/3585490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
-   "orig": 50900,
-   "price": 45800,
-   "off": 10,
+   "t": "Rust",
+   "u": "https://store.steampowered.com/app/252490",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+   "orig": 188900,
+   "price": 94400,
+   "off": 50,
    "cur": "INR"
   },
   {
@@ -186,12 +186,21 @@
    "cur": "INR"
   },
   {
-   "t": "Palworld",
-   "u": "https://store.steampowered.com/app/1623730",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-   "orig": 130000,
-   "price": 91000,
-   "off": 30,
+   "t": "Standard Procedures",
+   "u": "https://store.steampowered.com/app/3585490",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+   "orig": 50900,
+   "price": 45800,
+   "off": 10,
+   "cur": "INR"
+  },
+  {
+   "t": "Euro Truck Simulator 2",
+   "u": "https://store.steampowered.com/app/227300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+   "orig": 97000,
+   "price": 24200,
+   "off": 75,
    "cur": "INR"
   },
   {
@@ -204,12 +213,12 @@
    "cur": "INR"
   },
   {
-   "t": "How to Fish",
-   "u": "https://store.steampowered.com/app/4001890",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
-   "orig": 35900,
-   "price": 22200,
-   "off": 38,
+   "t": "Kaiju Princess: Super Survivor Showdown",
+   "u": "https://store.steampowered.com/app/4234750",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1797474517",
+   "orig": 40900,
+   "price": 36800,
+   "off": 10,
    "cur": "INR"
   }
  ]
