@@ -19,6 +19,15 @@
    "cur": "INR"
   },
   {
+   "t": "Sons Of The Forest",
+   "u": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "orig": 130000,
+   "price": 35100,
+   "off": 73,
+   "cur": "INR"
+  },
+  {
    "t": "Cyberpunk 2077",
    "u": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -43,15 +52,6 @@
    "orig": 249900,
    "price": 124900,
    "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Resident Evil Requiem",
-   "u": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-   "orig": 439900,
-   "price": 250700,
-   "off": 43,
    "cur": "INR"
   },
   {
@@ -136,37 +136,19 @@
    "price": 104500,
    "off": 0,
    "cur": "INR"
-  },
-  {
-   "t": "Red Dead Redemption 2",
-   "u": "https://store.steampowered.com/app/1174180",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "orig": 499900,
-   "price": 124900,
-   "off": 75,
-   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "1000xRESIST",
-   "u": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
-   "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+   "t": "Graveyard Keeper",
+   "u": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 20, 2026 12:34 AM IST",
+ "updated": "Dec 21, 2026 12:40 AM IST",
  "indies": [
-  {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
-   "cur": "INR"
-  },
   {
    "t": "Euro Truck Simulator 2",
    "u": "https://store.steampowered.com/app/227300",
@@ -174,6 +156,15 @@
    "orig": 97000,
    "price": 24200,
    "off": 75,
+   "cur": "INR"
+  },
+  {
+   "t": "Stardew Valley",
+   "u": "https://store.steampowered.com/app/413150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "orig": 47900,
+   "price": 28700,
+   "off": 40,
    "cur": "INR"
   },
   {
@@ -195,6 +186,15 @@
    "cur": "INR"
   },
   {
+   "t": "Enshrouded",
+   "u": "https://store.steampowered.com/app/1203620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+   "orig": 179900,
+   "price": 143900,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
    "t": "Slay the Spire 2",
    "u": "https://store.steampowered.com/app/2868840",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
@@ -204,11 +204,11 @@
    "cur": "INR"
   },
   {
-   "t": "Enshrouded",
-   "u": "https://store.steampowered.com/app/1203620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-   "orig": 179900,
-   "price": 143900,
+   "t": "Moon Sweepers",
+   "u": "https://store.steampowered.com/app/5335510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+   "orig": 46900,
+   "price": 37500,
    "off": 20,
    "cur": "INR"
   },
@@ -219,15 +219,6 @@
    "orig": 149900,
    "price": 14900,
    "off": 90,
-   "cur": "INR"
-  },
-  {
-   "t": "Overcooked! 2",
-   "u": "https://store.steampowered.com/app/728880",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1797606594",
-   "orig": 56900,
-   "price": 14200,
-   "off": 75,
    "cur": "INR"
   }
  ]
