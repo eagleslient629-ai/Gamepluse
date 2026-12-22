@@ -55,20 +55,20 @@
    "cur": "INR"
   },
   {
-   "t": "Baldur's Gate 3",
-   "u": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "orig": 299900,
-   "price": 194900,
-   "off": 35,
-   "cur": "INR"
-  },
-  {
    "t": "ELDEN RING",
    "u": "https://store.steampowered.com/app/1245620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
    "orig": 359900,
    "price": 233900,
+   "off": 35,
+   "cur": "INR"
+  },
+  {
+   "t": "Baldur's Gate 3",
+   "u": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "orig": 299900,
+   "price": 194900,
    "off": 35,
    "cur": "INR"
   },
@@ -136,27 +136,18 @@
    "price": 112500,
    "off": 25,
    "cur": "INR"
-  },
-  {
-   "t": "EA SPORTS FC™ 27",
-   "u": "https://store.steampowered.com/app/4080220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
-   "orig": 399900,
-   "price": 159900,
-   "off": 60,
-   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Demonic Mahjong",
-   "u": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
-   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+   "t": "Dungeon Clawler",
+   "u": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 22, 2026 12:46 AM IST",
+ "updated": "Dec 23, 2026 12:51 AM IST",
  "indies": [
   {
    "t": "Euro Truck Simulator 2",
@@ -186,21 +177,21 @@
    "cur": "INR"
   },
   {
-   "t": "Clair Obscur: Expedition 33",
-   "u": "https://store.steampowered.com/app/1903340",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
-   "orig": 299900,
-   "price": 209900,
-   "off": 30,
-   "cur": "INR"
-  },
-  {
    "t": "Slay the Spire 2",
    "u": "https://store.steampowered.com/app/2868840",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
    "orig": 110000,
    "price": 88000,
    "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "Clair Obscur: Expedition 33",
+   "u": "https://store.steampowered.com/app/1903340",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
+   "orig": 299900,
+   "price": 209900,
+   "off": 30,
    "cur": "INR"
   },
   {
@@ -222,12 +213,12 @@
    "cur": "INR"
   },
   {
-   "t": "ASTRONEER",
-   "u": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-   "orig": 149900,
-   "price": 14900,
-   "off": 90,
+   "t": "Raft",
+   "u": "https://store.steampowered.com/app/648800",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+   "orig": 91500,
+   "price": 61300,
+   "off": 33,
    "cur": "INR"
   }
  ]
