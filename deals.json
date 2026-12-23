@@ -1,15 +1,6 @@
 {
  "steam": [
   {
-   "t": "It Takes Two",
-   "u": "https://store.steampowered.com/app/1426210",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
-   "orig": 219900,
-   "price": 43900,
-   "off": 80,
-   "cur": "INR"
-  },
-  {
    "t": "Red Dead Redemption 2",
    "u": "https://store.steampowered.com/app/1174180",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
@@ -55,12 +46,12 @@
    "cur": "INR"
   },
   {
-   "t": "ELDEN RING",
-   "u": "https://store.steampowered.com/app/1245620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "orig": 359900,
-   "price": 233900,
-   "off": 35,
+   "t": "Resident Evil Requiem",
+   "u": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+   "orig": 439900,
+   "price": 250700,
+   "off": 43,
    "cur": "INR"
   },
   {
@@ -69,6 +60,15 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "orig": 299900,
    "price": 194900,
+   "off": 35,
+   "cur": "INR"
+  },
+  {
+   "t": "ELDEN RING",
+   "u": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "orig": 359900,
+   "price": 233900,
    "off": 35,
    "cur": "INR"
   },
@@ -120,15 +120,6 @@
    "cur": "INR"
   },
   {
-   "t": "Defilade",
-   "u": "https://store.steampowered.com/app/5246700",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
-   "orig": 104500,
-   "price": 104500,
-   "off": 0,
-   "cur": "INR"
-  },
-  {
    "t": "Bodycam",
    "u": "https://store.steampowered.com/app/2406770",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
@@ -136,18 +127,36 @@
    "price": 112500,
    "off": 25,
    "cur": "INR"
+  },
+  {
+   "t": "EA SPORTS FC™ 27",
+   "u": "https://store.steampowered.com/app/4080220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+   "orig": 399900,
+   "price": 159900,
+   "off": 60,
+   "cur": "INR"
+  },
+  {
+   "t": "Defilade",
+   "u": "https://store.steampowered.com/app/5246700",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+   "orig": 104500,
+   "price": 104500,
+   "off": 0,
+   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Dungeon Clawler",
-   "u": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+   "t": "Fortune Seller",
+   "u": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 23, 2026 12:51 AM IST",
+ "updated": "Dec 24, 2026 12:52 AM IST",
  "indies": [
   {
    "t": "Euro Truck Simulator 2",
@@ -168,12 +177,12 @@
    "cur": "INR"
   },
   {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
+   "t": "Clair Obscur: Expedition 33",
+   "u": "https://store.steampowered.com/app/1903340",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
+   "orig": 299900,
+   "price": 209900,
+   "off": 30,
    "cur": "INR"
   },
   {
@@ -186,12 +195,12 @@
    "cur": "INR"
   },
   {
-   "t": "Clair Obscur: Expedition 33",
-   "u": "https://store.steampowered.com/app/1903340",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
-   "orig": 299900,
-   "price": 209900,
-   "off": 30,
+   "t": "Stardew Valley",
+   "u": "https://store.steampowered.com/app/413150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "orig": 47900,
+   "price": 28700,
+   "off": 40,
    "cur": "INR"
   },
   {
@@ -213,11 +222,11 @@
    "cur": "INR"
   },
   {
-   "t": "Raft",
-   "u": "https://store.steampowered.com/app/648800",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
-   "orig": 91500,
-   "price": 61300,
+   "t": "Project Zomboid",
+   "u": "https://store.steampowered.com/app/108600",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "orig": 114900,
+   "price": 76900,
    "off": 33,
    "cur": "INR"
   }
