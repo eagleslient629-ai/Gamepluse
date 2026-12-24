@@ -10,15 +10,6 @@
    "cur": "INR"
   },
   {
-   "t": "Sons Of The Forest",
-   "u": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "orig": 130000,
-   "price": 35100,
-   "off": 73,
-   "cur": "INR"
-  },
-  {
    "t": "Cyberpunk 2077",
    "u": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -48,7 +39,7 @@
   {
    "t": "Resident Evil Requiem",
    "u": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "orig": 439900,
    "price": 250700,
    "off": 43,
@@ -78,6 +69,15 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
    "orig": 150000,
    "price": 112500,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
+   "t": "Forza Horizon 6",
+   "u": "https://store.steampowered.com/app/2483190",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+   "orig": 549900,
+   "price": 412400,
    "off": 25,
    "cur": "INR"
   },
@@ -129,34 +129,25 @@
    "cur": "INR"
   },
   {
-   "t": "EA SPORTS FC™ 27",
-   "u": "https://store.steampowered.com/app/4080220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
-   "orig": 399900,
-   "price": 159900,
-   "off": 60,
-   "cur": "INR"
-  },
-  {
-   "t": "Defilade",
-   "u": "https://store.steampowered.com/app/5246700",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
-   "orig": 104500,
-   "price": 104500,
+   "t": "Warhammer 40,000: Dawn of War IV",
+   "u": "https://store.steampowered.com/app/2272360",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1797861289",
+   "orig": 419900,
+   "price": 419900,
    "off": 0,
    "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Fortune Seller",
-   "u": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+   "t": "Sea of Stars: Sunset Edition",
+   "u": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 24, 2026 12:52 AM IST",
+ "updated": "Dec 25, 2026 12:45 AM IST",
  "indies": [
   {
    "t": "Euro Truck Simulator 2",
@@ -195,15 +186,6 @@
    "cur": "INR"
   },
   {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
-   "cur": "INR"
-  },
-  {
    "t": "Enshrouded",
    "u": "https://store.steampowered.com/app/1203620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
@@ -213,21 +195,30 @@
    "cur": "INR"
   },
   {
-   "t": "Moon Sweepers",
-   "u": "https://store.steampowered.com/app/5335510",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
-   "orig": 46900,
-   "price": 37500,
-   "off": 20,
+   "t": "Stardew Valley",
+   "u": "https://store.steampowered.com/app/413150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "orig": 47900,
+   "price": 28700,
+   "off": 40,
    "cur": "INR"
   },
   {
-   "t": "Project Zomboid",
-   "u": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-   "orig": 114900,
-   "price": 76900,
-   "off": 33,
+   "t": "Hollow Knight: Silksong",
+   "u": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+   "orig": 88000,
+   "price": 66000,
+   "off": 25,
+   "cur": "INR"
+  },
+  {
+   "t": "Dressmaker",
+   "u": "https://store.steampowered.com/app/4019220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
+   "orig": 71900,
+   "price": 57500,
+   "off": 20,
    "cur": "INR"
   }
  ]
