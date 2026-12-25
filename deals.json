@@ -75,32 +75,23 @@
   {
    "t": "Forza Horizon 6",
    "u": "https://store.steampowered.com/app/2483190",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
    "orig": 549900,
    "price": 412400,
    "off": 25,
    "cur": "INR"
   },
   {
-   "t": "Football Manager 27",
-   "u": "https://store.steampowered.com/app/4530370",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-   "orig": 449900,
-   "price": 359900,
+   "t": "BeamNG.drive",
+   "u": "https://store.steampowered.com/app/284160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1797333371",
+   "orig": 110000,
+   "price": 88000,
    "off": 20,
    "cur": "INR"
   }
  ],
  "trending": [
-  {
-   "t": "Call of Duty®: Modern Warfare® 4",
-   "u": "https://store.steampowered.com/app/4435490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
-   "orig": 499900,
-   "price": 349900,
-   "off": 30,
-   "cur": "INR"
-  },
   {
    "t": "Baldur's Gate 3",
    "u": "https://store.steampowered.com/app/1086940",
@@ -129,6 +120,33 @@
    "cur": "INR"
   },
   {
+   "t": "Call of Duty®: Modern Warfare® 4",
+   "u": "https://store.steampowered.com/app/4435490",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+   "orig": 499900,
+   "price": 349900,
+   "off": 30,
+   "cur": "INR"
+  },
+  {
+   "t": "Resident Evil Requiem",
+   "u": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "orig": 439900,
+   "price": 250700,
+   "off": 43,
+   "cur": "INR"
+  },
+  {
+   "t": "EA SPORTS FC™ 27",
+   "u": "https://store.steampowered.com/app/4080220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+   "orig": 399900,
+   "price": 159900,
+   "off": 60,
+   "cur": "INR"
+  },
+  {
    "t": "Warhammer 40,000: Dawn of War IV",
    "u": "https://store.steampowered.com/app/2272360",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1797861289",
@@ -136,28 +154,28 @@
    "price": 419900,
    "off": 0,
    "cur": "INR"
+  },
+  {
+   "t": "Red Dead Redemption 2",
+   "u": "https://store.steampowered.com/app/1174180",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "orig": 499900,
+   "price": 124900,
+   "off": 75,
+   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Sea of Stars: Sunset Edition",
-   "u": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
-   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+   "t": "DEATHLOOP",
+   "u": "https://store.epicgames.com/en-US/p/deathloop",
+   "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 25, 2026 12:45 AM IST",
+ "updated": "Dec 26, 2026 04:35 AM IST",
  "indies": [
-  {
-   "t": "Euro Truck Simulator 2",
-   "u": "https://store.steampowered.com/app/227300",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
-   "orig": 97000,
-   "price": 24200,
-   "off": 75,
-   "cur": "INR"
-  },
   {
    "t": "Rust",
    "u": "https://store.steampowered.com/app/252490",
@@ -165,6 +183,15 @@
    "orig": 188900,
    "price": 94400,
    "off": 50,
+   "cur": "INR"
+  },
+  {
+   "t": "Euro Truck Simulator 2",
+   "u": "https://store.steampowered.com/app/227300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+   "orig": 97000,
+   "price": 24200,
+   "off": 75,
    "cur": "INR"
   },
   {
@@ -195,15 +222,6 @@
    "cur": "INR"
   },
   {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
-   "cur": "INR"
-  },
-  {
    "t": "Hollow Knight: Silksong",
    "u": "https://store.steampowered.com/app/1030300",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
@@ -218,6 +236,15 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
    "orig": 71900,
    "price": 57500,
+   "off": 20,
+   "cur": "INR"
+  },
+  {
+   "t": "RimWorld",
+   "u": "https://store.steampowered.com/app/294100",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+   "orig": 150000,
+   "price": 120000,
    "off": 20,
    "cur": "INR"
   }
