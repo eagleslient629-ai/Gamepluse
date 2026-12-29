@@ -55,15 +55,6 @@
    "cur": "INR"
   },
   {
-   "t": "Schedule I",
-   "u": "https://store.steampowered.com/app/3164500",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
-   "orig": 88000,
-   "price": 52800,
-   "off": 40,
-   "cur": "INR"
-  },
-  {
    "t": "Baldur's Gate 3",
    "u": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
@@ -88,6 +79,15 @@
    "orig": 150000,
    "price": 112500,
    "off": 25,
+   "cur": "INR"
+  },
+  {
+   "t": "Moon Sweepers",
+   "u": "https://store.steampowered.com/app/5335510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+   "orig": 46900,
+   "price": 37500,
+   "off": 20,
    "cur": "INR"
   }
  ],
@@ -136,27 +136,18 @@
    "price": 159900,
    "off": 60,
    "cur": "INR"
-  },
-  {
-   "t": "Defilade",
-   "u": "https://store.steampowered.com/app/5246700",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
-   "orig": 104500,
-   "price": 104500,
-   "off": 0,
-   "cur": "INR"
   }
  ],
  "epicFree": [
   {
-   "t": "Alien: Isolation",
-   "u": "https://store.epicgames.com/en-US/p/alien-isolation",
-   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+   "t": "The Survivalists",
+   "u": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
+   "img": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
    "orig": 0,
    "cur": "INR"
   }
  ],
- "updated": "Dec 29, 2026 07:31 AM IST",
+ "updated": "Dec 30, 2026 05:18 AM IST",
  "indies": [
   {
    "t": "Rust",
@@ -195,12 +186,12 @@
    "cur": "INR"
   },
   {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
+   "t": "Moon Sweepers",
+   "u": "https://store.steampowered.com/app/5335510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+   "orig": 46900,
+   "price": 37500,
+   "off": 20,
    "cur": "INR"
   },
   {
@@ -213,21 +204,21 @@
    "cur": "INR"
   },
   {
-   "t": "Moon Sweepers",
-   "u": "https://store.steampowered.com/app/5335510",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
-   "orig": 46900,
-   "price": 37500,
-   "off": 20,
-   "cur": "INR"
-  },
-  {
    "t": "Clair Obscur: Expedition 33",
    "u": "https://store.steampowered.com/app/1903340",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
    "orig": 299900,
    "price": 209900,
    "off": 30,
+   "cur": "INR"
+  },
+  {
+   "t": "Stardew Valley",
+   "u": "https://store.steampowered.com/app/413150",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "orig": 47900,
+   "price": 28700,
+   "off": 40,
    "cur": "INR"
   }
  ]
