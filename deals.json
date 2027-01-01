@@ -10,6 +10,15 @@
    "cur": "INR"
   },
   {
+   "t": "Sons Of The Forest",
+   "u": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "orig": 130000,
+   "price": 35100,
+   "off": 73,
+   "cur": "INR"
+  },
+  {
    "t": "Cyberpunk 2077",
    "u": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -33,15 +42,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "orig": 249900,
    "price": 124900,
-   "off": 50,
-   "cur": "INR"
-  },
-  {
-   "t": "Ghost of Tsushima DIRECTOR'S CUT",
-   "u": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "orig": 399900,
-   "price": 199900,
    "off": 50,
    "cur": "INR"
   },
@@ -82,12 +82,12 @@
    "cur": "INR"
   },
   {
-   "t": "Forza Horizon 6",
-   "u": "https://store.steampowered.com/app/2483190",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
-   "orig": 549900,
-   "price": 412400,
-   "off": 25,
+   "t": "Moon Sweepers",
+   "u": "https://store.steampowered.com/app/5335510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1797545746",
+   "orig": 46900,
+   "price": 37500,
+   "off": 20,
    "cur": "INR"
   }
  ],
@@ -102,15 +102,6 @@
    "cur": "INR"
   },
   {
-   "t": "ELDEN RING",
-   "u": "https://store.steampowered.com/app/1245620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "orig": 359900,
-   "price": 233900,
-   "off": 35,
-   "cur": "INR"
-  },
-  {
    "t": "Call of Duty®: Modern Warfare® 4",
    "u": "https://store.steampowered.com/app/4435490",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
@@ -120,21 +111,21 @@
    "cur": "INR"
   },
   {
+   "t": "ELDEN RING",
+   "u": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "orig": 359900,
+   "price": 233900,
+   "off": 35,
+   "cur": "INR"
+  },
+  {
    "t": "Bodycam",
    "u": "https://store.steampowered.com/app/2406770",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
    "orig": 150000,
    "price": 112500,
    "off": 25,
-   "cur": "INR"
-  },
-  {
-   "t": "EA SPORTS FC™ 27",
-   "u": "https://store.steampowered.com/app/4080220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
-   "orig": 399900,
-   "price": 159900,
-   "off": 60,
    "cur": "INR"
   }
  ],
@@ -147,7 +138,7 @@
    "cur": "INR"
   }
  ],
- "updated": "Jan 01, 2027 05:17 AM IST",
+ "updated": "Jan 02, 2027 05:25 AM IST",
  "indies": [
   {
    "t": "Rust",
@@ -165,6 +156,15 @@
    "orig": 97000,
    "price": 24200,
    "off": 75,
+   "cur": "INR"
+  },
+  {
+   "t": "Enshrouded",
+   "u": "https://store.steampowered.com/app/1203620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+   "orig": 179900,
+   "price": 143900,
+   "off": 20,
    "cur": "INR"
   },
   {
@@ -186,11 +186,11 @@
    "cur": "INR"
   },
   {
-   "t": "Enshrouded",
-   "u": "https://store.steampowered.com/app/1203620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-   "orig": 179900,
-   "price": 143900,
+   "t": "Moon Sweepers",
+   "u": "https://store.steampowered.com/app/5335510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1797545746",
+   "orig": 46900,
+   "price": 37500,
    "off": 20,
    "cur": "INR"
   },
@@ -201,15 +201,6 @@
    "orig": 150000,
    "price": 120000,
    "off": 20,
-   "cur": "INR"
-  },
-  {
-   "t": "Stardew Valley",
-   "u": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "orig": 47900,
-   "price": 28700,
-   "off": 40,
    "cur": "INR"
   },
   {
